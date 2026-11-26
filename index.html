@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Япония многоликая · Практикум по ДМК</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#272121;background:#faf5f0;--red:#a12639;--line:#e4d6d1;--muted:#695957}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--red);text-underline-offset:.22em}
+button,a,summary,input,textarea{touch-action:manipulation}
+:focus-visible{outline:3px solid #075f83;outline-offset:4px}
+.wrap{width:min(960px,calc(100% - 2rem));margin:auto}
+header{background:#321c25;color:#fff9f5;padding:clamp(2rem,7vw,5rem) 0}
+header a{color:#ffd3ce}
+header .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.5rem}
+.eyebrow{color:#ffb9b3;font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:Georgia,serif}
+h1{font-size:clamp(2.65rem,8vw,5.7rem);line-height:.98;margin-bottom:1.15rem;letter-spacing:-.04em}
+h2{font-size:clamp(1.8rem,5vw,2.7rem);margin-bottom:.65rem}
+h3{font-size:1.18rem}
+p,li,label,textarea{line-height:1.55}
+.poster{width:clamp(150px,29vw,295px);border-radius:1rem;display:block;aspect-ratio:16/9;object-fit:cover}
+main{padding:1.7rem 0 3rem}
+nav,.controls{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+nav{margin-bottom:1.5rem}
+button,.mode{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:.75rem;background:#fffdfb;padding:.65rem 1rem;color:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+button.primary,.mode[aria-current]{background:var(--red);color:white;border-color:var(--red)}
+.card,details.teacher{background:#fffdfb;border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,4vw,2rem)}
+.card{box-shadow:0 10px 30px #4220230a}
+.meta{font-weight:700;color:var(--red);margin-bottom:.65rem}
+.muted{color:var(--muted)}
+fieldset{border:0;padding:0;margin:1rem 0;min-width:0}
+legend{font-size:1.22rem;font-weight:750;margin-bottom:.75rem;padding:0}
+.choice{display:flex;gap:.7rem;align-items:baseline;padding:.65rem .8rem;border:1px solid var(--line);border-radius:.6rem;margin-bottom:.45rem;cursor:pointer}
+.choice:has(:checked){background:#f9edea;border-color:var(--red)}
+.choice input{accent-color:var(--red)}
+.feedback{background:#f4eee9;border-radius:.65rem;padding:.8rem 1rem;margin:1rem 0}
+.feedback p:last-child{margin-bottom:0}
+textarea{display:block;width:100%;font:inherit;min-height:7rem;border:1px solid #ad9994;border-radius:.65rem;padding:.7rem;margin:.5rem 0 1rem;resize:vertical}
+summary{cursor:pointer;font-weight:700}
+.teacher{margin-top:1.3rem}
+.teacher p{margin:.8rem 0 0}
+progress{width:100%;height:.55rem;accent-color:var(--red);margin-bottom:1rem}
+[hidden]{display:none!important}
+@media(max-width:650px){header .wrap{grid-template-columns:1fr}.poster{width:min(245px,100%)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>
+<p class="eyebrow">Деловые межкультурные коммуникации</p>
+<h1>Япония<br>многоликая</h1>
+<a href="https://www.youtube.com/watch?v=0llOKwYCf6Q" target="_blank" rel="noopener">Открыть документальный фильм на YouTube</a>
+</div>
+<img class="poster" alt="" src="https://i.ytimg.com/vi/0llOKwYCf6Q/mqdefault.jpg" onerror="this.hidden=true" width="320" height="180">
+</div></header>
+<main class="wrap">
+<nav aria-label="Варианты практикума">
+<a class="mode" href="#quiz" id="quiz-link">Викторина</a>
+<a class="mode" href="#cases" id="cases-link">Разбор в группах</a>
+</nav>
+<section id="quiz" class="card" aria-labelledby="quiz-title">
+<h2 id="quiz-title">Что было в фильме?</h2>
+<p class="muted">8 вопросов · 7–10 минут · индивидуально</p>
+<div id="quiz-body"></div>
+</section>
+<section id="cases" class="card" aria-labelledby="cases-title" hidden>
+<h2 id="cases-title">От эпизода к деловой ситуации</h2>
+<p class="muted">4 кейса · 15–20 минут · в группах</p>
+<p>Выберите кейс, пересмотрите эпизод и запишите решение. Затем сравните его с разбором и представьте группе за одну минуту.</p>
+<nav id="case-nav" aria-label="Кейсы"></nav>
+<div id="case-body"></div>
+</section>
+<details class="teacher">
+<summary>Преподавателю</summary>
+<p><strong>Викторина.</strong> После просмотра дайте студентам пройти тест на телефонах. Разберите вопросы, где ответы разошлись, по таймкодам из обратной связи.</p>
+<p><strong>Кейсы.</strong> Распределите по одному кейсу на группу. Оцените три компонента по одному баллу: точная деталь эпизода, обоснованная интерпретация, конкретное действие в деловой ситуации. Итоговый вопрос для аудитории — какие сведения помогли бы проверить ваши интерпретации?</p>
+<p><strong>Связь с РПД.</strong> Темы 1 (вербальная и невербальная коммуникация), 2 (культурные модели), 3 (организационные ценности), 5 (стереотипы и барьеры).</p>
+<p><strong>Учебник Т. Т. Черкашиной.</strong> § 1.4, с. 30 (культурная грамотность), § 5.4, с. 157 (диалог с японскими партнёрами), § 8.2, с. 291 и § 8.3, с. 316 (невербальные средства и их культурный контекст). Сопоставьте тезисы учебника с конкретными голосами и ситуациями в фильме.</p>
+<p class="muted">Баллы и черновики доступны до перезагрузки страницы.</p>
+</details>
+<noscript><p>Для работы заданий включите JavaScript в браузере.</p></noscript>
+</main>
+<script>
+const film = 'https://www.youtube.com/watch?v=0llOKwYCf6Q';
+const questions = [
+  ['Ханами', 'Как, по словам диктора, жители узнают, когда ждать цветения сакуры?', ['Сроки объявляют в начале года и больше не уточняют', 'Следят за прогнозами, о сроках сообщают даже по телевидению', 'Ориентируются по началу учебного года'], 1, 'Фильм связывает ожидание ханами с наблюдением за погодой и публичными прогнозами цветения.', '01:14'],
+  ['Синтоистский обряд', 'Что посетители омывают в пещере при храме, чтобы, по их поверью, приумножить это?', ['Рис', 'Керамические чаши', 'Деньги'], 2, 'Собеседник объясняет, что омовение денег, по поверью, должно принести достаток.', '07:21'],
+  ['Компании и переработки', 'Какую меру против переработок описывает диктор?', ['Дни, когда сотрудники должны уйти из офиса в 17:30', 'Дополнительную смену по субботам', 'Обязательное сокращение обеденного перерыва'], 0, 'Фильм приводит пример дней без переработок с установленным временем ухода из офиса.', '19:21'],
+  ['Завод на Хоккайдо', 'Какое правило для посетителей завода показано в репортаже?', ['Посетители моют уличную обувь перед входом', 'Посетители оставляют уличную обувь и надевают тапочки', 'Посетители надевают бахилы поверх уличной обуви'], 1, 'В эпизоде подчёркивается чистота на предприятии. У входа меняют обувь.', '24:16'],
+  ['Знакомство с фермером', 'Что фермер протягивает при знакомстве в эпизоде о выращивании риса?', ['Пакет риса', 'Приглашение на экскурсию', 'Визитную карточку'], 2, 'Диктор сравнивает этот жест с поведением офисного служащего при знакомстве.', '29:35'],
+  ['Чаши раку', 'Как в фильме мастер формует чаши раку?', ['Вручную, без гончарного круга', 'На гончарном круге по единому шаблону', 'Отливает в одинаковых формах'], 0, 'Мастер работает вручную. Диктор обращает внимание на асимметрию и неодинаковую толщину стенок.', '39:01'],
+  ['Театр но', 'Чем занимается глава театральной семьи, хотя уже не выходит на сцену?', ['Проектирует новое здание театра', 'Репетирует с сыновьями', 'Обучает зрителей изготовлению масок'], 1, 'В эпизоде он работает с сыновьями над точными, символичными движениями.', '42:04'],
+  ['Дзюдо', 'Как участник тренировки объясняет поклон сопернику?', ['Как просьбу начать следующий раунд', 'Как обязательный знак признания поражения', 'Как проявление уважения к тому, кто помогает стать сильнее'], 2, 'Участник связывает поклон с уважением и объясняет, что благодаря сопернику можно стать сильнее.', '47:56']
+];
+const cases = [
+  ['Визитка', '29:35', 'Ритуал знакомства', 'Вы приехали обсуждать поставку с небольшой фермой. Собеседник представился и протянул визитку, через минуту разговор перейдёт к партиям товара.', 'Что именно сделал фермер в фильме и с кем его сравнил диктор?', 'Как этот жест помогает начать деловое общение?', 'Что вы скажете в ответ и как уточните, кто будет вашим контактным лицом по поставкам?', 'Фермер вручает визитку, и диктор сравнивает его с офисным служащим. Карточка помогает зафиксировать имя и контакт. Представьтесь, поблагодарите и уточните, с кем согласовывать объёмы и сроки. Этот эпизод даёт пример из конкретной встречи.'],
+  ['Рабочее время', '19:21', 'Организационные нормы', 'Ваши команды в разных часовых поясах. Коллеги предлагают срочный созвон, который у партнёра начнётся после 17:30.', 'Какую меру против переработок описывает фильм? Что сотрудник говорит об отпуске на своём предприятии?', 'Чем правило организации отличается от того, как люди пользуются доступным временем отдыха?', 'Сформулируйте сообщение партнёру с двумя способами согласовать срочное решение.', 'Диктор описывает дни с обязательным уходом в 17:30. Собеседник говорит, что на его предприятии предусмотрен отпуск, который сотрудники не используют полностью. Уточните рабочее окно команды и предложите созвон в это окно или письменное согласование с конкретным сроком.'],
+  ['Поклон', '47:56', 'Невербальная коммуникация', 'На первой встрече один из партнёров слегка кланяется. Коллега решает, что жест означает согласие с предложением.', 'Как участник тренировки по дзюдо объясняет поклон?', 'Что меняется при переносе жеста из спортивного контекста на переговоры?', 'Как вы проверите, согласована ли предложенная дата поставки?', 'Участник рассказывает об уважении к сопернику. На встрече поклон можно прочитать как приветствие или знак уважения. Уточните решение словами: «Правильно ли я понимаю, что мы согласовали поставку на 15-е?»'],
+  ['Обобщения', '48:25', 'Стереотипы и границы вывода', 'Коллега предлагает заранее исключить из проекта стажёров из Японии: «Им будет неинтересна работа с зарубежными клиентами».', 'О какой работе рассказывает студентка? Какие планы студентов передаёт следующий собеседник?', 'Что позволяют утверждать эти высказывания о показанных людях? Какие выводы требуют дополнительных данных?', 'Как вы предложите узнать интересы кандидатов до распределения ролей?', 'Студентка хочет знакомить иностранных туристов с японской культурой. Следующий собеседник перечисляет разные планы, в том числе общение с иностранцами. Предложите всем кандидатам одинаковый вопрос об интересе к работе с клиентами и попросите привести пример такого опыта или описать, чему они хотят научиться.']
+];
+const quizBody = document.querySelector('#quiz-body');
+const caseBody = document.querySelector('#case-body');
+const answers = [];
+const notes = cases.map(() => '');
+const revealed = cases.map(() => false);
+let current = 0;
+let selectedCase = 0;
+
+function episode(time) {
+  const [minutes, seconds] = time.split(':').map(Number);
+  return `<a href="${film}&amp;t=${minutes * 60 + seconds}s" target="_blank" rel="noopener">Эпизод на YouTube · ${time}</a>`;
+}
+
+function focusInside(container) {
+  container.firstElementChild.tabIndex = -1;
+  container.firstElementChild.focus();
+}
+
+function renderQuiz() {
+  if (current === questions.length) {
+    const score = answers.filter((answer, index) => answer === questions[index][3]).length;
+    quizBody.innerHTML = `<h3>Ваш результат — ${score} из ${questions.length}</h3>
+      <details><summary>Посмотреть ответы</summary><ol>${questions.map(([topic,, options, right, explanation, time], i) =>
+        `<li><strong>${topic} · ${answers[i] === right ? 'верно' : 'ошибка'}</strong><br>
+        Ваш ответ: ${options[answers[i]]}.<br>Правильный ответ: ${options[right]}. ${explanation} ${episode(time)}</li>`).join('')}</ol></details>
+      <p class="controls"><button class="primary" id="restart">Пройти заново</button></p>`;
+    quizBody.querySelector('#restart').onclick = () => {
+      answers.length = 0;
+      current = 0;
+      renderQuiz();
+      focusInside(quizBody);
+    };
+    return;
+  }
+  const [topic, prompt, options, right, explanation, time] = questions[current];
+  const answer = answers[current];
+  const checked = answer !== undefined;
+  quizBody.innerHTML = `<p class="meta">Вопрос ${current + 1} из ${questions.length} · ${topic}</p>
+    <progress aria-label="Проверено вопросов" value="${answers.length}" max="${questions.length}"></progress>
+    <form>
+      <fieldset ${checked ? 'disabled' : ''}><legend>${prompt}</legend>
+        ${options.map((option, index) => `<label class="choice"><input type="radio" name="answer" value="${index}" ${index === answer ? 'checked' : ''} required><span>${option}</span></label>`).join('')}
+      </fieldset>
+      ${checked ? `<div class="feedback" tabindex="-1"><p><strong>${answer === right ? 'Верно' : 'Правильный ответ — ' + options[right]}</strong></p><p>${explanation} ${episode(time)}</p></div>` : ''}
+      <button class="primary" type="submit">${checked ? (current + 1 === questions.length ? 'Мой результат' : 'Следующий вопрос') : 'Проверить'}</button>
+    </form>`;
+  quizBody.querySelector('form').onsubmit = event => {
+    event.preventDefault();
+    if (checked) current++;
+    else answers[current] = Number(new FormData(event.currentTarget).get('answer'));
+    renderQuiz();
+    if (checked) focusInside(quizBody);
+    else quizBody.querySelector('.feedback').focus();
+  };
+}
+
+function renderCase() {
+  const [label, time, title, situation, scene, interpretation, action, model] = cases[selectedCase];
+  document.querySelectorAll('#case-nav button').forEach((button, index) => {
+    button.classList.toggle('primary', selectedCase === index);
+    button.setAttribute('aria-pressed', selectedCase === index);
+  });
+  caseBody.innerHTML = `<p class="meta" style="margin-top:1.2rem">${label} · ${episode(time)}</p>
+    <h3>${title}</h3><p>${situation}</p>
+    <ol><li>${scene}</li><li>${interpretation}</li><li>${action}</li></ol>
+    <label for="note"><strong>Ответ группы</strong></label>
+    <textarea id="note" placeholder="Деталь эпизода, объяснение и ваше действие"></textarea>
+    <details ${revealed[selectedCase] ? 'open' : ''}><summary>Сверить с разбором</summary><p style="margin-top:.7rem">${model}</p></details>`;
+  const index = selectedCase;
+  const note = caseBody.querySelector('textarea');
+  note.value = notes[index];
+  note.oninput = () => { notes[index] = note.value; };
+  const details = caseBody.querySelector('details');
+  details.ontoggle = () => { revealed[index] = details.open; };
+}
+
+cases.forEach(([label], index) => {
+  const button = document.createElement('button');
+  button.textContent = label;
+  button.onclick = () => {
+    selectedCase = index;
+    renderCase();
+    focusInside(caseBody);
+  };
+  document.querySelector('#case-nav').append(button);
+});
+
+function showMode() {
+  const mode = location.hash === '#cases' ? 'cases' : 'quiz';
+  for (const id of ['quiz', 'cases']) {
+    document.getElementById(id).hidden = id !== mode;
+    const link = document.getElementById(id + '-link');
+    if (id === mode) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('hashchange', showMode);
+renderQuiz();
+renderCase();
+showMode();
+</script>
+</body>
+</html>
